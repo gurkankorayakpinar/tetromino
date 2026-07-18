@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tetromino</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="game-container">
+        <div class="side-panel">
+            <div class="stat-box">
+                <h3>SIRADAKİ</h3>
+                <canvas id="nextCanvas" width="140" height="140"></canvas>
+            </div>
+            <div class="stat-box">
+                <h3>SAKLANAN (C)</h3>
+                <canvas id="holdCanvas" width="140" height="140"></canvas>
+            </div>
+            <div class="controls-info">
+                <p>↑ : Döndür</p>
+                <p>↓ : Hızlandır</p>
+                <p>Space : Düşür</p>
+                <p>C : Değiştir</p>
+                <p>P : Duraklat</p>
+            </div>
+        </div>
+
+        <div class="main-board">
+            <!-- 12 x 30 grid (25 + 5 satır), 28px ölçek -->
+            <div id="pause-overlay">DURAKLATILDI</div>
+            <canvas id="tetris" width="336" height="840"></canvas>
+        </div>
+
+        <div class="side-panel">
+            <div class="stat-box">
+                <h3>PUAN</h3>
+                <p id="score">0</p>
+            </div>
+            <div class="stat-box">
+                <h3>LEVEL</h3>
+                <p id="level">1</p>
+            </div>
+            <div class="stat-box">
+                <h3>HIZ</h3>
+                <p id="speed">1.00x</p>
+            </div>
+            <div class="stat-box">
+                <h3>SÜRE</h3>
+                <p id="timer">00:00</p>
+            </div>
+        </div>
+    </div>
+    <div id="game-over" class="overlay">
+        <div class="message">
+            <h1>OYUN BİTTİ</h1>
+            <p id="final-score"></p>
+            <button onclick="location.reload()">Tekrar Oyna</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
+
+<!-- GKA -->
