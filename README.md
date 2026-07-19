@@ -1,6 +1,6 @@
 # Tetromino
 
-- Oyun alanı 12 x 25 kare olarak belirlenmiştir. Ayrıca, en üstte 5 satırlık ek hareket alanı oluşturulmuştur.
+- Oyun alanı 12 x 25 kare olarak belirlenmiştir. Ayrıca, oyun alanının üstünde 5 satırlık ek hareket alanı oluşturulmuştur.
 
 - Seviye atlama özelliği süreye göre ayarlanmış olup, her seviye için belirlenen süre 3 dakikadır.
 
