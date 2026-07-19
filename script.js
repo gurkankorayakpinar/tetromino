@@ -12,7 +12,7 @@ hCtx.scale(SCALE, SCALE);
 
 const colors = [
     null,
-    '#FF0D72', '#0DC2FF', '#0DFF72', '#F538FF', '#FF8E0D', '#FFE138', '#3877FF'
+    '#8E44AD', '#F1C40F', '#D35400', '#2980B9', '#3498DB', '#27AE60', '#A93226'
 ];
 
 function createPiece(type) {
@@ -312,7 +312,7 @@ const player = { pos: { x: 0, y: 0 }, matrix: null, next: null, hold: null, canH
 document.addEventListener('keydown', event => {
     if (isGameOver) return;
 
-    if (event.keyCode === 80) { // P tuşu
+    if (event.keyCode === 80) { // "P" tuşu
         paused = !paused;
         document.getElementById('pause-overlay').style.display = paused ? 'flex' : 'none';
         return;
