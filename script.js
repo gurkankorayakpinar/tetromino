@@ -328,6 +328,7 @@ document.addEventListener('keydown', event => {
     else if (event.keyCode === 67) playerHold();
 });
 
+// "Sağ tık ile menü açma" özelliği devre dışı
 document.addEventListener('contextmenu', (event) => {
     event.preventDefault();
 });
