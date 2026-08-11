@@ -1,4 +1,4 @@
-const canvas = document.getElementById('tetris');
+const canvas = document.getElementById('tetromino');
 const context = canvas.getContext('2d');
 const nextCanvas = document.getElementById('nextCanvas');
 const nCtx = nextCanvas.getContext('2d');
